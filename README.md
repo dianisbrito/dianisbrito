@@ -1,6 +1,6 @@
 # Hi, I'm Diana Brito Hoyos 👋
 
-**Biologist & Biostatistician | Data Analyst**
+**Biologist | Data Analyst**
 📍 Córdoba, Argentina
 
 Biologist with over 12 years of experience integrating remote sensing, advanced statistical analysis and scientific programming to address complex problems in public health, ecology, agriculture and the environment. Specialized in satellite image time-series processing, predictive modelling with R and Python, development of interactive dashboards in Shiny, and implementation of computer vision algorithms (YOLO).
@@ -37,8 +37,6 @@ Biologist with over 12 years of experience integrating remote sensing, advanced 
 - 🦟 **[Vector Surveillance — Spatial SQL Analytics](https://github.com/dianisbrito/vector-surveillance-spatial-sql)** — SQL-driven geospatial analytics for household-level entomological surveillance: SQL queries → GIS vector layers (GeoPandas) → spatial autocorrelation analysis (Moran's I).
 - 🐔 **Automatic detection of welfare-indicating behaviors in broiler chickens (YOLO v8):** Computer vision models for animal welfare monitoring.
 - 🐭 **Predicting Mice Abundance with Sentinel-2:** Integration of remote sensing and predictive modelling to estimate rodent reservoir abundance. Published in *Ecological Informatics* (2019).
-- 🌡️ **Urban Heat Islands, Mosquito Biodiversity and Vegetation:** Spatial analysis funded by the National Geographic Society (Grant NGS67544R-20).
-- 🦟 **Climate Change and Dengue in Córdoba:** Modelling of meteorological and ecological drivers of dengue, funded by the Burroughs Wellcome Fund (Subaward 453277-19F82).
 
 ---
 
