@@ -27,7 +27,7 @@ Biologist with over 12 years of experience integrating remote sensing, advanced 
 
 ## 🚀 Featured Projects
 
-- 📊 [DGC-emmeans](https://github.com/dianisbrito/DGC-emmeans) — R function for post hoc mean grouping (letters) in linear models and GLMs, cross-checked against InfoStat's DGC test with reproducible scripts and evidence.
+- 📊 **[DGC-emmeans](https://github.com/dianisbrito/DGC-emmeans)** — R function for post hoc mean grouping (letters) in linear models and GLMs, cross-checked against InfoStat's DGC test with reproducible scripts and evidence.
 - 📈 **[Sales Funnel Conversion Analytics](https://github.com/dianisbrito/sales-funnel-conversion-analytics):** Statistical/ML analysis of a Prospect→Opportunity→Sale conversion funnel: Multiple Correspondence Analysis, SMOTE-balanced classification (Decision Tree, Random Forest, LDA), and business-facing insights (CPA, ROI by channel, revenue-at-risk).
 - 🧬 **[Melanoma Immunotherapy Survival Analysis](https://github.com/dianisbrito/Melanoma-immunotherapy-survival)** — Rigorous biostatistics: Kaplan-Meier, Cox proportional hazards (PCA / clustering / Aitchison-CLR covariate strategies), cross-validated logistic regression, ROC/AUC.
 - 🌿 **[Remote-Sensing Vegetation Indices & Species Abundance](https://github.com/dianisbrito/species-abundance-remote-sensing)** — Zero-inflated GLM/GAM modeling: NDVI/environmental drivers of small-mammal abundance, with explicit overdispersion and zero-inflation diagnostics.
